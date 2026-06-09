@@ -1,0 +1,12 @@
+{
+  "name": "mobilewright-demo-pom",
+  "private": true,
+  "scripts": {
+    "test": "npx mobilewright test",
+    "show-report": "npx mobilewright show-report"
+  },
+  "dependencies": {
+    "@mobilewright/test": "^0.0.41",
+    "mobilewright": "^0.0.41"
+  }
+}
